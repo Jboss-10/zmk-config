@@ -1,0 +1,13 @@
+file_format: "1"
+id: hillslide46
+name: Hillslide 46
+type: shield
+url: https://github.com/Jboss-10/zmk-config
+requires:
+  - pro_micro
+features:
+  - keys
+  - display
+siblings:
+  - hillslide46_left
+  - hillslide46_right

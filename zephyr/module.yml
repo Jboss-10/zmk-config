@@ -1,3 +1,4 @@
+name: zmk-keyboard-hillslide46
 build:
   settings:
     board_root: .
