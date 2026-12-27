@@ -1,11 +1,25 @@
-board: [ "xiao_ble" ]
-shield: [ "hillslide46_left", "hillslide46_right" ]
+# ZMK build matrix — Hillslide 46 on Seeed XIAO nRF52840
+#
+# Note: on ZMK v0.3 (pinned in config/west.yml) the board target is
+# `seeeduino_xiao_ble`. (It was renamed to `xiao_ble` only on zmk main.)
+#
+# Each entry under `include:` produces one firmware image.
+# Left half = central (USB + ZMK Studio); right half = BLE peripheral.
+
 include:
-  - board: bdn9_rev2
-  - board: nice_nano
-    shield: reviung41
-  - board: nice_nano
-    shield: corne_left
+  # Left half — central, hosts ZMK Studio over USB
+  - board: seeeduino_xiao_ble
+    shield: hillslide46_left
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y
-    artifact-name: corne_left_with_studio
+    artifact-name: hillslide46_left_with_studio
+
+  # Right half — peripheral
+  - board: seeeduino_xiao_ble
+    shield: hillslide46_right
+    artifact-name: hillslide46_right
+
+  # Flash once on each MCU to wipe settings/pairings when switching configs
+  - board: seeeduino_xiao_ble
+    shield: settings_reset
+    artifact-name: settings_reset

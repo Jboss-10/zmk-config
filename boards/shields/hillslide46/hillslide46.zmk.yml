@@ -4,10 +4,10 @@ name: Hillslide 46
 type: shield
 url: https://github.com/Jboss-10/zmk-config
 requires:
-  - pro_micro
+  - seeed_xiao
 features:
   - keys
-  - display
+  - studio
 siblings:
   - hillslide46_left
   - hillslide46_right

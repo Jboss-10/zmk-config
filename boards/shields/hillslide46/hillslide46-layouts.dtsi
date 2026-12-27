@@ -1,18 +1,12 @@
-/ {
-    physical_layout0: physical_layout_0 {
-        compatible = "zmk,physical-layout";
-        display-name = "Default Layout";
-    };
-};
-
-
-
 #include <physical_layouts.dtsi>
 
 / {
     hillside46_layout: hillside46_layout {
         compatible = "zmk,physical-layout";
         display-name = "Hillside 46";
+
+        transform = <&default_transform>;
+        kscan = <&kscan0>;
 
         keys
             = <&key_physical_attrs     100     100       0     112 (-1000)     200     350>

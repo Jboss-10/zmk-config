@@ -1,6 +1,6 @@
 #include "hillslide46.dtsi" // The shared dtsi file is included in the overlay
 
-// Label of the kscan node in the dtsi
+// 7 column lines per half (col0-col6)
 &kscan0 {
     col-gpios
         = <&xiao_d 4 GPIO_ACTIVE_HIGH>
@@ -11,9 +11,4 @@
         , <&xiao_d 9 GPIO_ACTIVE_HIGH>
         , <&xiao_d 10 GPIO_ACTIVE_HIGH>
         ;
-};
-
-&physical_layout0 {
-    kscan = <&kscan0>; // Label of the kscan node this layout uses
-    transform = <&default_transform>; // Label of the matrix transform this layout uses
 };

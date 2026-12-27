@@ -1,6 +1,16 @@
-if SHIELD_MY_KEYBOARD
+if SHIELD_HILLSLIDE46_LEFT
 
 config ZMK_KEYBOARD_NAME
     default "Hillslide 46"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_HILLSLIDE46_LEFT || SHIELD_HILLSLIDE46_RIGHT
+
+config ZMK_SPLIT
+    default y
 
 endif
