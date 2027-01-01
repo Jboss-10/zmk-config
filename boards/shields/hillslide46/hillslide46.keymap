@@ -15,8 +15,8 @@
         Canary {
             bindings = <
 &kp ESC     &kp W  &kp L  &kp Y  &kp P     &kp B                                                                     &kp Z          &kp F     &kp O     &kp U      &kp SEMI  &kp EQUAL
-&kp LSHIFT  &kp C  &kp R  &kp S  &kp T     &kp G                                                                     &kp M          &kp N     &kp E     &kp I      &kp A     &kp MINUS
-&kp LCTRL   &kp Q  &kp J  &kp V  &kp D     &kp K     &to 1                                                  &kp TAB  &kp X          &kp H     &kp FSLH  &kp COMMA  &kp DOT   &kp APOS
+&kp LSHIFT  &kp C  &kp R  &kp S  &kp T     &kp G                                                                     &kp M          &kp N     &kp E     &kp I      &kp A     &kp APOS
+&kp LCTRL   &kp Q  &kp J  &kp V  &kp D     &kp K     &to 1                                                  &kp TAB  &kp X          &kp H     &kp FSLH  &kp COMMA  &kp DOT   &kp MINUS
                                  &kp LALT  &kp LGUI  &mo 2  &mt RIGHT_SHIFT SPACE    &mt RIGHT_SHIFT ENTER  &mo 3    &kp BACKSPACE  &kp RALT
             >;
         };
